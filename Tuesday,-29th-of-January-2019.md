@@ -1,4 +1,4 @@
-In our first meeting the following member of team were present:
+In our first meeting the following members of team were present:
 
 * Ignacio Montes Álvarez
 * Miguel Garnacho Vélez
