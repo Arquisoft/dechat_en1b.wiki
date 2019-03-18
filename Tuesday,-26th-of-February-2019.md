@@ -1,4 +1,4 @@
-In our third meeting the following members of team were present:
+In our fifth meeting the following members of team were present:
 
 - Ignacio Montes Álvarez
 - Miguel Garnacho Vélez
